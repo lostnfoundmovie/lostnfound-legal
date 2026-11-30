@@ -14,59 +14,59 @@
     a:hover { text-decoration: underline; }
     ul { padding-left: 20px; }
     .muted { color:#6e6e73; }
+    .lang { float: right; font-size: 14px; }
   </style>
 </head>
 <body>
+  <p class="lang"><strong>English</strong> · <a href="ru/privacy" lang="ru">Русский</a></p>
   <h1>Privacy Policy</h1>
-  <small>Effective date: 2025-08-14</small>
-  <p>This Privacy Policy explains how <strong>Lost &amp; Found Movie</strong> (“we”, “us”, “our”) processes personal data when you use our app.</p>
+  <small>Effective date: 2026-11-30</small>
+  <p>This Privacy Policy explains how <strong>Lost &amp; Found Movie</strong> (“we”, “us”, “our”) processes personal data when you use our iOS app.</p>
 
   <h2>What data we process</h2>
   <ul>
-    <li><strong>Country inferred from IP (approximate location)</strong> — used to show streaming availability for your region.</li>
-    <li><strong>Display name (optional)</strong> — shown in the UI only; you can change or clear it at any time.</li>
-    <li><strong>Movie likes/favorites</strong> — stored so you can revisit and manage your picks.</li>
-    <li><strong>Diagnostics</strong> (e.g., crash reports) — used to fix bugs and improve stability.</li>
+    <li><strong>Anonymous account ID.</strong> When you tap “Get started”, the app creates an anonymous account (Firebase Authentication) with a random ID. We don’t ask for your name, email or phone number.</li>
+    <li><strong>Country.</strong> The first time you use the app, it looks up your country from your IP address (via ipapi.co) and stores the country code in your profile, to show where a movie is available to stream. We don’t store your IP address.</li>
+    <li><strong>Watch later list.</strong> The movies you save.</li>
+    <li><strong>Games with a friend.</strong> The account IDs of the two players, the 25 movies of the game, which movies each player liked or skipped and how far each player got. We also keep the last movie you and a friend both liked, to show it on the Home screen.</li>
+    <li><strong>Searches and movie data requests.</strong> Your search queries and requests for posters and movie details go to TMDB. Like any website, TMDB sees your IP address.</li>
+    <li><strong>Sign in with Apple (optional, when available).</strong> If you choose to sign in with Apple to keep your data on a new phone, we receive the email address of your Apple ID (or Apple’s private relay address) and keep it with your account.</li>
   </ul>
-  <p>We do <strong>not</strong> collect email, phone number, precise GPS location, or payment information. We do not show ads and do not sell your data.</p>
+  <p>We do <strong>not</strong> collect your precise location, contacts, photos or payment details. The app has no ads and no analytics or tracking tools, and we do not sell your data.</p>
 
   <h2>Why we process data (legal bases)</h2>
   <ul>
-    <li><strong>Legitimate interests</strong>: infer country from IP, fetch images/metadata (TMDB CDN), and collect diagnostics.</li>
-    <li><strong>Contract</strong>: store likes/favorites to provide core functionality.</li>
-    <li><strong>Consent</strong>: if you choose to enter a display name, we process it to personalize the app.</li>
+    <li><strong>Contract:</strong> your account, the Watch later list and games with a friend are the features of the app.</li>
+    <li><strong>Legitimate interests:</strong> looking up your country to show regional streaming availability; keeping the service secure.</li>
   </ul>
 
-  <h2>Data Retention</h2>
+  <h2>Data retention</h2>
   <ul>
-    <li>Likes/Favorites — kept until you delete them or reset your data.</li>
-    <li>Display name — kept until you change or clear it.</li>
-    <li>Approximate country (inferred from IP) and basic security logs — retained up to <strong>90 days</strong>.</li>
-    <li>Diagnostics/Crash logs — typically retained up to <strong>90 days</strong> to investigate stability issues.</li>
+    <li><strong>Games</strong> are deleted automatically within about a day after they start, or earlier when a player ends the game.</li>
+    <li><strong>Your Watch later list</strong> and <strong>last match</strong> are kept until you reset your data or delete your account; your <strong>account ID and country</strong> until you delete your account.</li>
   </ul>
-  <p>We may retain aggregated, de-identified information without time limit.</p>
+  <p>In the app, open <em>About &amp; settings</em>: <strong>Reset my data</strong> removes your Watch later list, your games (with your likes) and your last match, and keeps the account; <strong>Delete account</strong> removes all of your data and your account ID. Both take effect right away and can’t be undone.</p>
 
-  <h2>Sharing and service providers</h2>
+  <h2>Service providers</h2>
   <ul>
-    <li><strong>Firebase (Google)</strong> — infrastructure (hosting/database) and crash reporting.</li>
-    <li><strong>TMDB</strong> — images and movie metadata are loaded from TMDB’s CDN/API.</li>
-    <li><strong>JustWatch</strong> — we link to streaming availability pages; when you follow a link, your IP may be visible to that service.</li>
+    <li><strong>Firebase (Google)</strong> — account, database and server functions. Servers are located in the United States.</li>
+    <li><strong>TMDB</strong> — movie search, posters and movie details.</li>
+    <li><strong>ipapi.co</strong> — country lookup from your IP address.</li>
+    <li><strong>Apple</strong> — Sign in with Apple, if you use it.</li>
   </ul>
+  <p>Streaming availability data comes from JustWatch through TMDB; the app doesn’t send your data to JustWatch.</p>
 
   <h2>International transfers</h2>
-  <p>Your data may be processed on servers outside your country. Where required, we rely on appropriate safeguards with our processors.</p>
-
-  <h2>Links to Third-Party Services</h2>
-  <p>Our app may display or link to third-party services (e.g., streaming providers via JustWatch). Your use of those services is governed by their privacy policies.</p>
+  <p>Your data may be processed on servers outside your country, in particular in the United States. Where required, we rely on appropriate safeguards offered by our providers.</p>
 
   <h2>Your rights</h2>
-  <p>Depending on your location, you may have rights to access, correct, delete, or restrict processing of your data, and to object to certain processing. To exercise these rights, contact us at <a href="mailto:lostnfoundmovies@gmail.com">lostnfoundmovies@gmail.com</a>.</p>
+  <p>Depending on where you live, you may have rights to access, correct or delete your data, to restrict or object to its processing, and to data portability. You can delete your data yourself in the app (see above). For other requests, email us at <a href="mailto:lostnfoundmovies@gmail.com">lostnfoundmovies@gmail.com</a> and include the User ID shown in <em>About &amp; settings</em>.</p>
 
   <h2>Children</h2>
-  <p>The app is not intended for children under <strong>13</strong> (or the age of digital consent in your country). We do not knowingly collect personal data from children.</p>
+  <p>The app is not intended for children under 13 (or the age of digital consent in your country). We do not knowingly collect personal data from children.</p>
 
   <h2>California Privacy Notice</h2>
-  <p>We do <strong>not “sell”</strong> or <strong>“share”</strong> personal information as defined by the CCPA/CPRA. California residents may request access, correction, or deletion of their personal information at <a href="mailto:lostnfoundmovies@gmail.com">lostnfoundmovies@gmail.com</a>. Categories we collect: identifiers (e.g., IP address), app activity/diagnostics, and approximate geolocation (country inferred from IP). Purposes: provide core features, show regional availability, maintain security and debug the app.</p>
+  <p>We do <strong>not “sell”</strong> or <strong>“share”</strong> personal information as defined by the CCPA/CPRA. Categories we collect: identifiers (a random account ID; an email address only if you use Sign in with Apple), app activity (Watch later list, games) and approximate location (country). Purposes: provide the app’s features and show regional streaming availability. California residents may request access, correction or deletion at <a href="mailto:lostnfoundmovies@gmail.com">lostnfoundmovies@gmail.com</a>.</p>
 
   <h2>Changes</h2>
   <p>We may update this Policy from time to time. We will post the new version here and update the effective date.</p>
@@ -78,6 +78,6 @@
   <p><em>This product uses the TMDB API but is not endorsed or certified by TMDB.</em><br>
      <em>Streaming availability data provided by JustWatch.</em></p>
 
-  <p class="muted">© 2025 Lost &amp; Found Movie</p>
+  <p class="muted">© 2025–2026 Lost &amp; Found Movie</p>
 </body>
 </html>
